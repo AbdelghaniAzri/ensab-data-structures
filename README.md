@@ -1,14 +1,17 @@
 # Structures de Données — ENSAB
 
-Dépôt des supports de cours, notes détaillées et travaux pratiques de Structures de Données.
+Dépôt des supports de cours, rappels, fiches et travaux pratiques de Structures de Données.
 
 ## Organisation du dépôt
 
-- `cours/` : Supports et synthèses de cours
-- `notes_detaillees/` : Notes complètes, preuves et exemples détaillés
-- `tps/` : Énoncés, corrigés et ressources de travaux pratiques
+- `fr/Cours/` : Supports et synthèses de cours (en français)
+- `fr/TPs/` : Énoncés et ressources de travaux pratiques
+- `fr/TDs/` : Travaux dirigés et exercices d'application
+- `fr/Rappel/` : Rappels de début de séance et points clés
+- `fr/Fiches memo/` : Fiches de synthèse et mémos
+- `fr/DL/` : Devoirs libres / livrables
 
 ## État d'avancement (TP 7)
 
-- **Cours :** ABR, Tas-Max / Files de priorité, et Arbres AVL (mises à jour publiées après relecture).
-- **TP 7 :** Traiter **EX1** et **EX2** à partir des supports déjà diffusés ; **EX3 (AVL)** sera abordé après publication du support de cours correspondant.
+- **Cours :** Support du cours Arbres AVL (mises à jour publié après relecture).
+- **TP 7 :** Traiter **EX1** et **EX2** à partir des supports déjà diffusés ; le support de cours des AVL étant déjà publié, l'**EX3 (AVL)** peut également être abordé.
